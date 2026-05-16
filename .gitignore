@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Playwright browser downloads (optional, but common)
+# (Keep if you want to avoid committing these.)
+playwright/.local-browsers/
+
+# Generated outputs
+output.csv
+*.png
+*.svg
+*.jpg
+*.jpeg
+*.gif
+
+# OS files
+.DS_Store
+Thumbs.db
+
